@@ -1,99 +1,99 @@
 {
-  "last_updated": "2026-12-06 11:27 AM Dubai Time",
+  "last_updated": "2026-12-07 12:35 PM Dubai Time",
   "log": [
-    "[11:14:36] Starting Daily Price Comparison Scraper...",
-    "[11:14:36] Loaded 7 products to track.",
-    "[11:14:36] --------------------------------------------------",
-    "[11:14:36] Processing Product: Product 1 (Barcode: 5056141881928)",
-    "[11:14:36] Amazon: Searching barcode 5056141881928...",
-    "[11:14:37] Amazon Error: HTTP Error 422",
-    "[11:14:42] Noon: Searching barcode 5056141881928...",
-    "[11:14:46] Noon Error: HTTP Error 423",
-    "[11:14:51] Noon Minutes: Searching barcode 5056141881928...",
-    "[11:15:47] Noon Minutes: Product not found.",
-    "[11:15:52] Talabat: Searching barcode 5056141881928...",
-    "[11:15:58] Talabat Error: HTTP Error 423",
-    "[11:16:03] Careem Quik: Searching barcode 5056141881928...",
-    "[11:16:03] Careem Error: Session Token is missing. Skipping.",
-    "[11:16:03] Finished product: Product 1",
-    "[11:16:13] --------------------------------------------------",
-    "[11:16:13] Processing Product: Product 2 (Barcode: 6291101714444)",
-    "[11:16:13] Amazon: Searching barcode 6291101714444...",
-    "[11:16:14] Amazon Error: HTTP Error 422",
-    "[11:16:19] Noon: Searching barcode 6291101714444...",
-    "[11:16:24] Noon Error: HTTP Error 423",
-    "[11:16:29] Noon Minutes: Searching barcode 6291101714444...",
-    "[11:17:25] Noon Minutes: Product not found.",
-    "[11:17:30] Talabat: Searching barcode 6291101714444...",
-    "[11:17:35] Talabat Error: HTTP Error 423",
-    "[11:17:40] Careem Quik: Searching barcode 6291101714444...",
-    "[11:17:40] Careem Error: Session Token is missing. Skipping.",
-    "[11:17:40] Finished product: Product 2",
-    "[11:17:50] --------------------------------------------------",
-    "[11:17:50] Processing Product: Product 3 (Barcode: 6291101713676)",
-    "[11:17:50] Amazon: Searching barcode 6291101713676...",
-    "[11:17:51] Amazon Error: HTTP Error 422",
-    "[11:17:56] Noon: Searching barcode 6291101713676...",
-    "[11:18:09] Noon Success: RSP=None, List=None",
-    "[11:18:14] Noon Minutes: Searching barcode 6291101713676...",
-    "[11:19:10] Noon Minutes: Product not found.",
-    "[11:19:15] Talabat: Searching barcode 6291101713676...",
-    "[11:19:20] Talabat Error: HTTP Error 423",
-    "[11:19:25] Careem Quik: Searching barcode 6291101713676...",
-    "[11:19:25] Careem Error: Session Token is missing. Skipping.",
-    "[11:19:25] Finished product: Product 3",
-    "[11:19:35] --------------------------------------------------",
-    "[11:19:35] Processing Product: Product 4 (Barcode: 6291101712006)",
-    "[11:19:35] Amazon: Searching barcode 6291101712006...",
-    "[11:19:36] Amazon Error: HTTP Error 422",
-    "[11:19:41] Noon: Searching barcode 6291101712006...",
-    "[11:19:48] Noon Error: HTTP Error 423",
-    "[11:19:53] Noon Minutes: Searching barcode 6291101712006...",
-    "[11:20:49] Noon Minutes: Product not found.",
-    "[11:20:54] Talabat: Searching barcode 6291101712006...",
-    "[11:20:59] Talabat Error: HTTP Error 423",
-    "[11:21:04] Careem Quik: Searching barcode 6291101712006...",
-    "[11:21:04] Careem Error: Session Token is missing. Skipping.",
-    "[11:21:04] Finished product: Product 4",
-    "[11:21:14] --------------------------------------------------",
-    "[11:21:14] Processing Product: Product 5 (Barcode: 5056141881935)",
-    "[11:21:14] Amazon: Searching barcode 5056141881935...",
-    "[11:21:15] Amazon Error: HTTP Error 422",
-    "[11:21:20] Noon: Searching barcode 5056141881935...",
-    "[11:22:16] Noon Success: RSP=1.00, List=250.00",
-    "[11:22:21] Noon Minutes: Searching barcode 5056141881935...",
-    "[11:23:17] Noon Minutes: Product not found.",
-    "[11:23:22] Talabat: Searching barcode 5056141881935...",
-    "[11:23:30] Talabat Error: HTTP Error 423",
-    "[11:23:35] Careem Quik: Searching barcode 5056141881935...",
-    "[11:23:35] Careem Error: Session Token is missing. Skipping.",
-    "[11:23:35] Finished product: Product 5",
-    "[11:23:45] --------------------------------------------------",
-    "[11:23:45] Processing Product: Product 6 (Barcode: 6291101716608)",
-    "[11:23:45] Amazon: Searching barcode 6291101716608...",
-    "[11:23:46] Amazon Error: HTTP Error 422",
-    "[11:23:51] Noon: Searching barcode 6291101716608...",
-    "[11:23:55] Noon Error: HTTP Error 423",
-    "[11:24:00] Noon Minutes: Searching barcode 6291101716608...",
-    "[11:24:55] Noon Minutes: Product not found.",
-    "[11:25:00] Talabat: Searching barcode 6291101716608...",
-    "[11:25:08] Talabat Error: HTTP Error 423",
-    "[11:25:13] Careem Quik: Searching barcode 6291101716608...",
-    "[11:25:13] Careem Error: Session Token is missing. Skipping.",
-    "[11:25:13] Finished product: Product 6",
-    "[11:25:23] --------------------------------------------------",
-    "[11:25:23] Processing Product: Product 7 (Barcode: 6291101710002)",
-    "[11:25:23] Amazon: Searching barcode 6291101710002...",
-    "[11:25:24] Amazon Error: HTTP Error 422",
-    "[11:25:29] Noon: Searching barcode 6291101710002...",
-    "[11:25:36] Noon Error: HTTP Error 423",
-    "[11:25:41] Noon Minutes: Searching barcode 6291101710002...",
-    "[11:26:37] Noon Minutes: Product not found.",
-    "[11:26:42] Talabat: Searching barcode 6291101710002...",
-    "[11:26:48] Talabat Error: HTTP Error 423",
-    "[11:26:53] Careem Quik: Searching barcode 6291101710002...",
-    "[11:26:53] Careem Error: Session Token is missing. Skipping.",
-    "[11:26:53] Finished product: Product 7"
+    "[12:27:36] Starting Daily Price Comparison Scraper...",
+    "[12:27:36] Loaded 7 products to track.",
+    "[12:27:36] --------------------------------------------------",
+    "[12:27:36] Processing Product: Product 1 (Barcode: 5056141881928)",
+    "[12:27:36] Amazon: Searching barcode 5056141881928...",
+    "[12:27:36] Amazon Error: HTTP Error 422",
+    "[12:27:41] Noon: Searching barcode 5056141881928...",
+    "[12:27:46] Noon Error: HTTP Error 423",
+    "[12:27:51] Noon Minutes: Searching barcode 5056141881928...",
+    "[12:28:47] Noon Minutes: Product not found.",
+    "[12:28:52] Talabat: Searching barcode 5056141881928...",
+    "[12:28:59] Talabat Error: HTTP Error 423",
+    "[12:29:04] Careem Quik: Searching barcode 5056141881928...",
+    "[12:29:04] Careem Error: Session Token is missing. Skipping.",
+    "[12:29:04] Finished product: Product 1",
+    "[12:29:14] --------------------------------------------------",
+    "[12:29:14] Processing Product: Product 2 (Barcode: 6291101714444)",
+    "[12:29:14] Amazon: Searching barcode 6291101714444...",
+    "[12:29:14] Amazon Error: HTTP Error 422",
+    "[12:29:19] Noon: Searching barcode 6291101714444...",
+    "[12:30:16] Noon Success: RSP=None, List=None",
+    "[12:30:21] Noon Minutes: Searching barcode 6291101714444...",
+    "[12:31:17] Noon Minutes: Product not found.",
+    "[12:31:22] Talabat: Searching barcode 6291101714444...",
+    "[12:31:28] Talabat Error: HTTP Error 423",
+    "[12:31:33] Careem Quik: Searching barcode 6291101714444...",
+    "[12:31:33] Careem Error: Session Token is missing. Skipping.",
+    "[12:31:33] Finished product: Product 2",
+    "[12:31:43] --------------------------------------------------",
+    "[12:31:43] Processing Product: Product 3 (Barcode: 6291101713676)",
+    "[12:31:43] Amazon: Searching barcode 6291101713676...",
+    "[12:31:44] Amazon Error: HTTP Error 422",
+    "[12:31:49] Noon: Searching barcode 6291101713676...",
+    "[12:32:04] Noon Success: RSP=None, List=None",
+    "[12:32:09] Noon Minutes: Searching barcode 6291101713676...",
+    "[12:32:13] Noon Minutes Error: HTTP Error 403",
+    "[12:32:18] Talabat: Searching barcode 6291101713676...",
+    "[12:32:21] Talabat Error: HTTP Error 403",
+    "[12:32:26] Careem Quik: Searching barcode 6291101713676...",
+    "[12:32:26] Careem Error: Session Token is missing. Skipping.",
+    "[12:32:26] Finished product: Product 3",
+    "[12:32:36] --------------------------------------------------",
+    "[12:32:36] Processing Product: Product 4 (Barcode: 6291101712006)",
+    "[12:32:36] Amazon: Searching barcode 6291101712006...",
+    "[12:32:40] Amazon Error: HTTP Error 403",
+    "[12:32:45] Noon: Searching barcode 6291101712006...",
+    "[12:32:48] Noon Error: HTTP Error 403",
+    "[12:32:53] Noon Minutes: Searching barcode 6291101712006...",
+    "[12:32:57] Noon Minutes Error: HTTP Error 403",
+    "[12:33:02] Talabat: Searching barcode 6291101712006...",
+    "[12:33:05] Talabat Error: HTTP Error 403",
+    "[12:33:10] Careem Quik: Searching barcode 6291101712006...",
+    "[12:33:10] Careem Error: Session Token is missing. Skipping.",
+    "[12:33:10] Finished product: Product 4",
+    "[12:33:20] --------------------------------------------------",
+    "[12:33:20] Processing Product: Product 5 (Barcode: 5056141881935)",
+    "[12:33:20] Amazon: Searching barcode 5056141881935...",
+    "[12:33:24] Amazon Error: HTTP Error 403",
+    "[12:33:29] Noon: Searching barcode 5056141881935...",
+    "[12:33:33] Noon Error: HTTP Error 403",
+    "[12:33:38] Noon Minutes: Searching barcode 5056141881935...",
+    "[12:33:41] Noon Minutes Error: HTTP Error 403",
+    "[12:33:46] Talabat: Searching barcode 5056141881935...",
+    "[12:33:50] Talabat Error: HTTP Error 403",
+    "[12:33:55] Careem Quik: Searching barcode 5056141881935...",
+    "[12:33:55] Careem Error: Session Token is missing. Skipping.",
+    "[12:33:55] Finished product: Product 5",
+    "[12:34:05] --------------------------------------------------",
+    "[12:34:05] Processing Product: Product 6 (Barcode: 6291101716608)",
+    "[12:34:05] Amazon: Searching barcode 6291101716608...",
+    "[12:34:08] Amazon Error: HTTP Error 403",
+    "[12:34:13] Noon: Searching barcode 6291101716608...",
+    "[12:34:17] Noon Error: HTTP Error 403",
+    "[12:34:22] Noon Minutes: Searching barcode 6291101716608...",
+    "[12:34:26] Noon Minutes Error: HTTP Error 403",
+    "[12:34:31] Talabat: Searching barcode 6291101716608...",
+    "[12:34:34] Talabat Error: HTTP Error 403",
+    "[12:34:39] Careem Quik: Searching barcode 6291101716608...",
+    "[12:34:39] Careem Error: Session Token is missing. Skipping.",
+    "[12:34:39] Finished product: Product 6",
+    "[12:34:49] --------------------------------------------------",
+    "[12:34:49] Processing Product: Product 7 (Barcode: 6291101710002)",
+    "[12:34:49] Amazon: Searching barcode 6291101710002...",
+    "[12:34:53] Amazon Error: HTTP Error 403",
+    "[12:34:58] Noon: Searching barcode 6291101710002...",
+    "[12:35:01] Noon Error: HTTP Error 403",
+    "[12:35:06] Noon Minutes: Searching barcode 6291101710002...",
+    "[12:35:10] Noon Minutes Error: HTTP Error 403",
+    "[12:35:15] Talabat: Searching barcode 6291101710002...",
+    "[12:35:19] Talabat Error: HTTP Error 403",
+    "[12:35:24] Careem Quik: Searching barcode 6291101710002...",
+    "[12:35:24] Careem Error: Session Token is missing. Skipping.",
+    "[12:35:24] Finished product: Product 7"
   ],
   "products": [
     {
@@ -145,8 +145,8 @@
         "noon": {
           "rsp": null,
           "list_price": null,
-          "url": "https://www.noon.com/uae-en/search/?q=6291101714444",
-          "status": "HTTP Error 423"
+          "url": "https://www.noon.com/uae-en/hotpack-perforated-sofra-roll-table-sheet-100-cm-x-100-cm-pack-of-6-6-units-multi-color-assorted-100x100cm/N23162672A/p/?o=eda1c8698017c08c",
+          "status": "Not Found"
         },
         "noon_minutes": {
           "rsp": null,
@@ -188,13 +188,13 @@
           "rsp": null,
           "list_price": null,
           "url": "https://minutes.noon.com/uae-en/search?q=6291101713676",
-          "status": "Not Stocked"
+          "status": "HTTP Error 403"
         },
         "talabat": {
           "rsp": null,
           "list_price": null,
           "url": "https://www.talabat.com/ae/en/search?q=6291101713676",
-          "status": "HTTP Error 423"
+          "status": "HTTP Error 403"
         },
         "careem": {
           "rsp": null,
@@ -212,25 +212,25 @@
           "rsp": null,
           "list_price": null,
           "url": "https://www.amazon.ae/s?k=6291101712006",
-          "status": "HTTP Error 422"
+          "status": "HTTP Error 403"
         },
         "noon": {
           "rsp": null,
           "list_price": null,
           "url": "https://www.noon.com/uae-en/search/?q=6291101712006",
-          "status": "HTTP Error 423"
+          "status": "HTTP Error 403"
         },
         "noon_minutes": {
           "rsp": null,
           "list_price": null,
           "url": "https://minutes.noon.com/uae-en/search?q=6291101712006",
-          "status": "Not Stocked"
+          "status": "HTTP Error 403"
         },
         "talabat": {
           "rsp": null,
           "list_price": null,
           "url": "https://www.talabat.com/ae/en/search?q=6291101712006",
-          "status": "HTTP Error 423"
+          "status": "HTTP Error 403"
         },
         "careem": {
           "rsp": null,
@@ -248,25 +248,25 @@
           "rsp": null,
           "list_price": null,
           "url": "https://www.amazon.ae/s?k=5056141881935",
-          "status": "HTTP Error 422"
+          "status": "HTTP Error 403"
         },
         "noon": {
-          "rsp": "1.00",
-          "list_price": "250.00",
-          "url": "https://www.noon.com/uae-en/heavy-duty-small-dustbin-liners/ZDE94757182550F1CA421Z/p/?o=zde94757182550f1ca421z-1",
-          "status": "Success"
+          "rsp": null,
+          "list_price": null,
+          "url": "https://www.noon.com/uae-en/search/?q=5056141881935",
+          "status": "HTTP Error 403"
         },
         "noon_minutes": {
           "rsp": null,
           "list_price": null,
           "url": "https://minutes.noon.com/uae-en/search?q=5056141881935",
-          "status": "Not Stocked"
+          "status": "HTTP Error 403"
         },
         "talabat": {
           "rsp": null,
           "list_price": null,
           "url": "https://www.talabat.com/ae/en/search?q=5056141881935",
-          "status": "HTTP Error 423"
+          "status": "HTTP Error 403"
         },
         "careem": {
           "rsp": null,
@@ -284,25 +284,25 @@
           "rsp": null,
           "list_price": null,
           "url": "https://www.amazon.ae/s?k=6291101716608",
-          "status": "HTTP Error 422"
+          "status": "HTTP Error 403"
         },
         "noon": {
           "rsp": null,
           "list_price": null,
           "url": "https://www.noon.com/uae-en/search/?q=6291101716608",
-          "status": "HTTP Error 423"
+          "status": "HTTP Error 403"
         },
         "noon_minutes": {
           "rsp": null,
           "list_price": null,
           "url": "https://minutes.noon.com/uae-en/search?q=6291101716608",
-          "status": "Not Stocked"
+          "status": "HTTP Error 403"
         },
         "talabat": {
           "rsp": null,
           "list_price": null,
           "url": "https://www.talabat.com/ae/en/search?q=6291101716608",
-          "status": "HTTP Error 423"
+          "status": "HTTP Error 403"
         },
         "careem": {
           "rsp": null,
@@ -320,25 +320,25 @@
           "rsp": null,
           "list_price": null,
           "url": "https://www.amazon.ae/s?k=6291101710002",
-          "status": "HTTP Error 422"
+          "status": "HTTP Error 403"
         },
         "noon": {
           "rsp": null,
           "list_price": null,
           "url": "https://www.noon.com/uae-en/search/?q=6291101710002",
-          "status": "HTTP Error 423"
+          "status": "HTTP Error 403"
         },
         "noon_minutes": {
           "rsp": null,
           "list_price": null,
           "url": "https://minutes.noon.com/uae-en/search?q=6291101710002",
-          "status": "Not Stocked"
+          "status": "HTTP Error 403"
         },
         "talabat": {
           "rsp": null,
           "list_price": null,
           "url": "https://www.talabat.com/ae/en/search?q=6291101710002",
-          "status": "HTTP Error 423"
+          "status": "HTTP Error 403"
         },
         "careem": {
           "rsp": null,
